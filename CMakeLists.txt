@@ -1,6 +1,6 @@
 ﻿cmake_minimum_required(VERSION 4.1)
 
-project(Graphics_Engine_OpenGL)
+project(MGE_Graphics_Engine)
 
 add_subdirectory(Core)
 add_subdirectory(Editor)
