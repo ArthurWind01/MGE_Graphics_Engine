@@ -5,5 +5,6 @@ project(Editor)
 add_executable(${PROJECT_NAME}
         src/main.cpp
 )
-target_link_libraries(${PROJECT_NAME} PRIVATE Core)
+
+target_link_libraries(${PROJECT_NAME} PRIVATE Engine)
 target_compile_features(${PROJECT_NAME} PUBLIC cxx_std_17)

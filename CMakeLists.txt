@@ -3,4 +3,6 @@
 project(MGE_Graphics_Engine)
 
 add_subdirectory(Core)
+add_subdirectory(Platform)
+add_subdirectory(Engine)
 add_subdirectory(Editor)

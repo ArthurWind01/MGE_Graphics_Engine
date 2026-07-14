@@ -3,6 +3,7 @@
 namespace MGE {
     class Application {
     public:
-        static void run();
+        Application();
+         int run_();
     };
 }
